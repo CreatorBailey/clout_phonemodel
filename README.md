@@ -5,6 +5,7 @@
 
 
 🛡️ License
+
 Copyright (c) 2026 CreatorBailey
 
 This model is the intellectual property of the author. You are granted permission to use it under the following conditions:
@@ -19,6 +20,7 @@ By using this model, you agree to these terms.
 For custom use cases or commercial licensing, contact me via Discord or the FiveM forums.
 
 👨‍💻 Credits
+
 Developed by Cloutmatic For support or questions, contact me on the FiveM forums under Gatorsman98 or Join Our New Discord!
 
 https://discord.gg/RQQyRpg2vB
